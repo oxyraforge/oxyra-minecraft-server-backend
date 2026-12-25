@@ -10,7 +10,7 @@
     </parent>
     <groupId>ru.oxyra</groupId>
     <artifactId>oxyra-minecraft-server-backend</artifactId>
-    <version>0.0.1-SNAPSHOT</version>
+    <version>0.0.1</version>
     <name>oxyra-minecraft-server-backend</name>
     <description>oxyra-minecraft-server-backend</description>
     <url/>
